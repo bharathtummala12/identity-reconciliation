@@ -1,0 +1,19 @@
+{
+  "name": "identity-reconciliation",
+  "version": "1.0.0",
+  "description": "Identity Reconciliation web service - consolidates customer contact information across purchases (/identify endpoint)",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "license": "MIT"
+}
